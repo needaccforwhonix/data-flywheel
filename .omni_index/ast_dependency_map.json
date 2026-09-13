@@ -1,0 +1,2320 @@
+[
+  {
+    "file": "LICENSE-dataset",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "conftest.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "pytest.ini",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": ".pre-commit-config.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "CONTRIBUTING.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "uv.lock",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "requirements.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": ".gitattributes",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "pyproject.toml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "openapi.json",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "README.md",
+    "dependencies": [
+      "Elasticsearch",
+      "openai",
+      "OpenAI",
+      "them",
+      "elasticsearch",
+      "os"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "LICENSE",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "ARCHITECTURE.md",
+    "dependencies": [
+      "src.config",
+      "DataSplitConfig",
+      "BaseModel",
+      "Literal",
+      "pydantic",
+      "typing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "LICENSE-3rd-party.txt",
+    "dependencies": [
+      "and"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": ".python-version",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": ".gitlab-ci.yml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": ".gitignore",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/06-evaluation-types-and-metrics.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/data-logging.md",
+    "dependencies": [
+      "json",
+      "Elasticsearch",
+      "openai",
+      "OpenAI",
+      "src.lib.integration.es_client",
+      "elasticsearch",
+      "get_es_client",
+      "os",
+      "time",
+      "uuid"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/08-workflow-orchestration.md",
+    "dependencies": [
+      "src.lib.flywheel.cleanup_manager",
+      "CleanupManager"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/11-helm-installation.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/09-nemo-platform-integration.md",
+    "dependencies": [
+      "LLMAsJudge",
+      "src.lib.nemo.evaluator",
+      "Embedding",
+      "src.lib.nemo.llm_as_judge",
+      "OpenAIFormatValidator",
+      "src.api.models",
+      "src.lib.nemo.embedding",
+      "src.lib.integration.openai_format_validator",
+      "Evaluator",
+      "WorkloadClassification"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/07-api-reference.md",
+    "dependencies": [
+      "requests",
+      "random",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/01-architecture.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/scripts.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/05-limitations-best-practices.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/12-lora-model-extraction.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/02-quickstart.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/dataset-validation.md",
+    "dependencies": [
+      "src.lib.integration.data_validator",
+      "WorkloadClassification",
+      "DataValidator",
+      "src.api.models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/04-audience-guide.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/10-production-deployment.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/03-configuration.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "config/config.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "notebooks/data-flywheel-bp-tutorial.ipynb",
+    "dependencies": [
+      "pathlib",
+      "re",
+      "display",
+      "IPython.display",
+      "pandas",
+      "required",
+      "src.scripts.load_test_data",
+      "random",
+      "load_data_to_elasticsearch",
+      "monitor_job",
+      "time",
+      "json",
+      "Path",
+      "dedent",
+      "datetime",
+      "notebooks.utils.job_monitor_helper",
+      "textwrap",
+      "os",
+      "nemo_microservices",
+      "sys",
+      "getpass",
+      "NeMoMicroservices",
+      "requests"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "notebooks/NAT_MIGRATION_GUIDE.md",
+    "dependencies": [
+      "tools",
+      "nat.builder.framework_enum",
+      "FunctionInfo",
+      "psycopg2",
+      "nat.builder.builder",
+      "Field",
+      "decimal",
+      "track_unregistered_function",
+      "langchain_core.prompts",
+      "nat.cli.register_workflow",
+      "aiva_agent.functions",
+      "FunctionBaseConfig",
+      "LLMFrameworkEnum",
+      "aiva_agent.utils",
+      "register_function",
+      "nat.profiler.decorators.function_tracking",
+      "Decimal",
+      "langchain_core.tools",
+      "my_function_fn",
+      "get_purchase_history",
+      "ChatPromptTemplate",
+      "functools",
+      "get_purchase_history_fn",
+      "src.common.utils",
+      "nat.builder.function_info",
+      "get_config",
+      "psycopg2.extras",
+      "urllib.parse",
+      "langchain_core.prompts.chat",
+      "nat.data_models.function",
+      "os",
+      "pydantic",
+      "urlparse",
+      "lru_cache",
+      "Builder",
+      "tool",
+      "logging",
+      "get_prompts"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "notebooks/README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "notebooks/data-flywheel-sdg.ipynb",
+    "dependencies": [
+      "DataDesignerConfigBuilder",
+      "SamplerColumnConfig",
+      "NeMoDataDesignerClient",
+      "nemo_microservices.data_designer.essentials",
+      "getpass",
+      "LLMTextColumnConfig",
+      "GaussianSamplerParams"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "notebooks/utils/job_monitor_helper.py",
+    "dependencies": [
+      "clear_output",
+      "pathlib",
+      "matplotlib.pyplot",
+      "Path",
+      "IPython.display",
+      "datetime",
+      "pandas",
+      "requests",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/run-dev.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/clear_mongodb_volume.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/clear_es_volume.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/deploy-nmp.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/clear_mlflow_volume.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/quick-test.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/run.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/clear_all_volumes.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/check_requirements.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/clear_redis_volume.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/generate_openapi.py",
+    "dependencies": [
+      "validate_path",
+      "json",
+      "src.scripts.utils",
+      "sys",
+      "pathlib",
+      "Path",
+      "app",
+      "src.app"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/stop.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/helm/clear-mongodb-data.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/helm/clear-es-data.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/helm/forward-ports.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/helm/clear-mlflow-data.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/helm/clear-redis-data.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "scripts/helm/clear-all-data.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/Dockerfile",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/override-values.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/docker-compose.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/docker-compose.dev.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/install-command.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/Chart.lock",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/endpoints.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/LICENSE",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/values.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/Chart.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/elasticsearch-service.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/dfw-configmap.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/api-service.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/kibana-service.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/kibana-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/mongodb-service.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/flower-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/secrets.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/mongodb-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/api-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/mlflow-service.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/celeryWorker-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/redis-service.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/celeryParentWorker-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/redis-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/mlflow-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/flower-service.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/elasticsearch-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/helm/data-flywheel/templates/_helpers.tpl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "third_party/licenses.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "data/aiva-final.jsonl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "data/aiva_primary_assistant_dataset.jsonl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "data/aiva-test.jsonl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "data/aiva_l1_dataset.jsonl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/conftest.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "NIMConfig",
+      "src.lib.flywheel.icl_selection",
+      "ICLSelection",
+      "src.api.schemas",
+      "LLMJudgeConfig",
+      "datetime",
+      "bson.objectid",
+      "MagicMock",
+      "locations",
+      "src.api.models",
+      "ObjectId",
+      "CustomizerConfig",
+      "DeploymentStatus",
+      "unittest.mock",
+      "EmbeddingConfig"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/test_config.py",
+    "dependencies": [
+      "pytest",
+      "pydantic",
+      "src.config",
+      "ValidationError"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/tasks/conftest.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "bson",
+      "datetime",
+      "MagicMock",
+      "src.api.models",
+      "ObjectId",
+      "CustomizerConfig",
+      "unittest.mock",
+      "settings"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/tasks/test_task_nim_deployment.py",
+    "dependencies": [
+      "pytest",
+      "tests.unit.tasks.conftest",
+      "bson",
+      "src.tasks.tasks",
+      "datetime",
+      "patch",
+      "ObjectId",
+      "src.api.models",
+      "FlywheelCancelledError",
+      "src.lib.flywheel.cancellation",
+      "unittest.mock",
+      "convert_result_to_task_result"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/tasks/test_task_data_management.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "tests.unit.tasks.conftest",
+      "bson",
+      "DataSplitConfig",
+      "src.tasks.tasks",
+      "src.lib.flywheel.cancellation",
+      "DatasetType",
+      "MagicMock",
+      "locations",
+      "src.api.models",
+      "ObjectId",
+      "FlywheelCancelledError",
+      "create_datasets",
+      "unittest.mock",
+      "convert_result_to_task_result"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/tasks/test_task_evaluations.py",
+    "dependencies": [
+      "pytest",
+      "NIMConfig",
+      "tests.unit.tasks.conftest",
+      "bson",
+      "src.tasks.tasks",
+      "datetime",
+      "src.api.models",
+      "ObjectId",
+      "run_generic_eval",
+      "unittest.mock",
+      "ANY",
+      "convert_result_to_task_result"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/tasks/test_task_initialize_workflow.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "LLMAsJudge",
+      "bson",
+      "src.api.schemas",
+      "src.tasks.tasks",
+      "initialize_workflow",
+      "TaskResult",
+      "LLMJudgeConfig",
+      "src.lib.nemo.llm_as_judge",
+      "patch",
+      "ObjectId",
+      "src.api.models",
+      "unittest",
+      "DeploymentStatus",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/tasks/test_task_customization.py",
+    "dependencies": [
+      "pytest",
+      "tests.unit.tasks.conftest",
+      "bson",
+      "start_customization",
+      "src.lib.flywheel.cancellation",
+      "src.tasks.tasks",
+      "datetime",
+      "src.api.models",
+      "ObjectId",
+      "FlywheelCancelledError",
+      "unittest.mock",
+      "ANY",
+      "convert_result_to_task_result"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/tasks/test_task_workflow.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "tests.unit.tasks.conftest",
+      "bson",
+      "DataSplitConfig",
+      "src.api.schemas",
+      "src.tasks.tasks",
+      "src.lib.flywheel.cancellation",
+      "src.api.models",
+      "ObjectId",
+      "FlywheelRunStatus",
+      "FlywheelCancelledError",
+      "unittest.mock",
+      "ANY",
+      "convert_result_to_task_result",
+      "EmbeddingConfig"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/tasks/test_cli.py",
+    "dependencies": [
+      "pytest",
+      "sys",
+      "MagicMock",
+      "src.tasks.cli",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/tasks/test_task_resource_management.py",
+    "dependencies": [
+      "pytest",
+      "bson",
+      "src.tasks.tasks",
+      "patch",
+      "ObjectId",
+      "cancel_job_resources",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/tasks/test_task_helpers.py",
+    "dependencies": [
+      "pytest",
+      "bson",
+      "src.tasks.tasks",
+      "TaskResult",
+      "MagicMock",
+      "src.api.models",
+      "ObjectId",
+      "FlywheelCancelledError",
+      "src.lib.flywheel.cancellation",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/models/test_nim_config.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "NIMConfig",
+      "patch",
+      "os",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/scripts/test_utils.py",
+    "dependencies": [
+      "pytest",
+      "validate_path",
+      "src.scripts.utils",
+      "pathlib",
+      "Path",
+      "get_project_root",
+      "patch",
+      "os",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/scripts/test_load_test_data.py",
+    "dependencies": [
+      "pytest",
+      "json",
+      "with",
+      "sys",
+      "src.scripts.utils",
+      "shutil",
+      "get_project_root",
+      "src.scripts.load_test_data",
+      "MagicMock",
+      "os",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/nemo/test_llm_as_judge.py",
+    "dependencies": [
+      "pytest",
+      "LLMAsJudge",
+      "src.lib.nemo.llm_as_judge",
+      "MagicMock",
+      "unittest.mock",
+      "validate_llm_judge"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/nemo/conftest.py",
+    "dependencies": [
+      "pytest",
+      "json",
+      "Mock",
+      "Embedding",
+      "src.lib.nemo.embedding",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/nemo/test_customizer.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "src.lib.nemo.customizer",
+      "MagicMock",
+      "ObjectId",
+      "Customizer",
+      "CustomizerConfig",
+      "bson.objectid",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/nemo/test_llm_judge_availability.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "LLMAsJudge",
+      "LLMJudgeConfig",
+      "src.lib.nemo.llm_as_judge",
+      "MagicMock",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/nemo/test_embedding.py",
+    "dependencies": [
+      "pytest",
+      "json",
+      "requests.exceptions",
+      "tests.unit.lib.nemo.conftest",
+      "ConnectionError",
+      "Mock",
+      "assert_request_payload",
+      "Embedding",
+      "src.lib.nemo.embedding",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/nemo/test_nmp_config.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "NIMConfig",
+      "ValidationError",
+      "pydantic"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/nemo/test_data_uploader.py",
+    "dependencies": [
+      "pytest",
+      "DataUploader",
+      "Mock",
+      "tempfile",
+      "src.lib.nemo.data_uploader",
+      "os",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/nemo/test_dms_client.py",
+    "dependencies": [
+      "pytest",
+      "Mock",
+      "DMSClient",
+      "src.lib.nemo.dms_client",
+      "requests",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/nemo/test_evaluator.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "bson",
+      "src.lib.nemo.evaluator",
+      "LLMJudgeConfig",
+      "datetime",
+      "MagicMock",
+      "EvalType",
+      "ObjectId",
+      "src.api.models",
+      "Evaluator",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/flywheel/test_job_manager.py",
+    "dependencies": [
+      "pytest",
+      "FlywheelJobManager",
+      "bson",
+      "datetime",
+      "src.lib.flywheel.job_manager",
+      "MagicMock",
+      "FlywheelRun",
+      "ObjectId",
+      "src.api.models",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/flywheel/test_cancellation.py",
+    "dependencies": [
+      "pytest",
+      "MagicMock",
+      "FlywheelCancelledError",
+      "src.lib.flywheel.cancellation",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/flywheel/test_icl_selection.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "identify_workload_type",
+      "src.lib.flywheel.icl_selection",
+      "ICLSelection",
+      "src.lib.flywheel.util",
+      "MagicMock",
+      "src.api.models",
+      "unittest.mock",
+      "WorkloadClassification",
+      "EmbeddingConfig"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/flywheel/test_cleanup_manager.py",
+    "dependencies": [
+      "pytest",
+      "bson",
+      "src.lib.flywheel.cleanup_manager",
+      "src.lib.flywheel",
+      "MagicMock",
+      "cleanup_manager",
+      "ObjectId",
+      "CleanupManager",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/flywheel/test_util.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "WorkloadClassification",
+      "DataSplitConfig",
+      "Counter",
+      "src.lib.flywheel.util",
+      "collections",
+      "src.lib.integration.data_validator",
+      "src.api.models",
+      "DataValidator"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/integration/test_es_client.py",
+    "dependencies": [
+      "pytest",
+      "ConnectionError",
+      "src.lib.integration.es_client",
+      "MagicMock",
+      "elasticsearch",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/integration/test_dataset_creator.py",
+    "dependencies": [
+      "src.config",
+      "src.lib.integration.dataset_creator",
+      "DataSplitConfig",
+      "format_training_data",
+      "src.lib.flywheel.util",
+      "DatasetCreator",
+      "src.api.models",
+      "WorkloadClassification"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/integration/test_record_exporter.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "RecordExporter",
+      "DataSplitConfig",
+      "src.lib.integration.record_exporter",
+      "src.lib.integration.es_client",
+      "MagicMock",
+      "ES_COLLECTION_NAME",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/integration/test_mlflow_client.py",
+    "dependencies": [
+      "pytest",
+      "json",
+      "src.config",
+      "MLflowConfig",
+      "MLflowClient",
+      "pathlib",
+      "Path",
+      "tempfile",
+      "MagicMock",
+      "src.api.models",
+      "src.lib.integration.mlflow_client",
+      "unittest.mock",
+      "WorkloadClassification"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/integration/test_data_validator.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "DataValidator",
+      "DataSplitConfig",
+      "src.lib.integration.data_validator",
+      "patch",
+      "src.api.models",
+      "unittest.mock",
+      "WorkloadClassification"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/lib/integration/test_openai_format_validator.py",
+    "dependencies": [
+      "pytest",
+      "json",
+      "patch",
+      "OpenAIFormatValidator",
+      "src.lib.integration.openai_format_validator",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/api/conftest.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "bson",
+      "src.api.schemas",
+      "datetime",
+      "MagicMock",
+      "ObjectId",
+      "DeploymentStatus",
+      "unittest.mock",
+      "settings"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/api/test_job_service_wait_for_llm.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "get_job_details",
+      "bson",
+      "src.api.schemas",
+      "src.tasks.tasks",
+      "wait_for_llm_as_judge",
+      "TaskResult",
+      "LLMJudgeConfig",
+      "MagicMock",
+      "src.api.models",
+      "ObjectId",
+      "DeploymentStatus",
+      "unittest.mock",
+      "src.api.job_service"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/api/test_db_manager.py",
+    "dependencies": [
+      "pytest",
+      "unittest.mock",
+      "TaskDBManager",
+      "bson",
+      "src.api.schemas",
+      "datetime",
+      "src.api.models",
+      "ObjectId",
+      "DeploymentStatus",
+      "ANY",
+      "src.api.db_manager"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/api/test_job_service_initialize_workflow.py",
+    "dependencies": [
+      "pytest",
+      "get_job_details",
+      "bson.errors",
+      "bson",
+      "src.tasks.tasks",
+      "validate_job_response_no_llm_judge",
+      "TaskResult",
+      "datetime",
+      "initialize_workflow",
+      "src.api.job_service",
+      "patch",
+      "ObjectId",
+      "src.api.models",
+      "unittest.mock",
+      "InvalidId",
+      "conftest"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/api/test_job_service_nim_run_status.py",
+    "dependencies": [
+      "pytest",
+      "get_job_details",
+      "bson",
+      "src.api.schemas",
+      "datetime",
+      "patch",
+      "ObjectId",
+      "DeploymentStatus",
+      "unittest.mock",
+      "src.api.job_service"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/api/test_models.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "Dataset",
+      "ValidationError",
+      "bson",
+      "DataSplitConfig",
+      "src.api.schemas",
+      "datetime",
+      "src.api.models",
+      "ObjectId",
+      "pydantic"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/api/test_job_service_create_datasets.py",
+    "dependencies": [
+      "pytest",
+      "get_job_details",
+      "bson",
+      "DataSplitConfig",
+      "src.tasks.tasks",
+      "datetime",
+      "src.api.models",
+      "ObjectId",
+      "requests",
+      "create_datasets",
+      "src.api.job_service"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/api/test_db.py",
+    "dependencies": [
+      "pytest",
+      "close_db",
+      "src.api.db",
+      "MagicMock",
+      "os",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/api/test_endpoints.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "fastapi",
+      "Mock",
+      "HTTPException",
+      "DataSplitConfig",
+      "bson",
+      "src.api.schemas",
+      "datetime",
+      "ObjectId",
+      "src.api.endpoints",
+      "unittest.mock"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/unit/api/test_job_service.py",
+    "dependencies": [
+      "pytest",
+      "fastapi",
+      "HTTPException",
+      "bson",
+      "src.api.schemas",
+      "datetime",
+      "MagicMock",
+      "ObjectId",
+      "unittest.mock",
+      "src.api.job_service"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/fixtures/common.py",
+    "dependencies": [
+      "pytest",
+      "json",
+      "os"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/fixtures/recorded_responses/chat_completion.json",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/integration/conftest.py",
+    "dependencies": [
+      "pytest",
+      "src.config",
+      "Generator",
+      "typing",
+      "src.api.db",
+      "datetime",
+      "get_db",
+      "MagicMock",
+      "FlywheelRun",
+      "collections.abc",
+      "src.api.models",
+      "os",
+      "unittest.mock",
+      "Any",
+      "settings"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/integration/test_evaluation_integration.py",
+    "dependencies": [
+      "DataSplitConfig",
+      "run_base_eval",
+      "src.config",
+      "LLMJudgeConfig",
+      "src.lib.integration.es_client",
+      "ES_COLLECTION_NAME",
+      "ObjectId",
+      "CustomizerConfig",
+      "Any",
+      "json",
+      "bson",
+      "init_db",
+      "src.tasks.tasks",
+      "src.api.db",
+      "datetime",
+      "src.api.models",
+      "get_db_manager",
+      "unittest.mock",
+      "src.api.db_manager",
+      "pytest",
+      "MagicMock",
+      "create_datasets",
+      "typing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/integration/test_deletion_integration.py",
+    "dependencies": [
+      "Dataset",
+      "FlywheelJobManager",
+      "HTTPException",
+      "src.api.schemas",
+      "src.api.job_service",
+      "ObjectId",
+      "delete_job_resources",
+      "bson",
+      "init_db",
+      "src.tasks.tasks",
+      "src.api.db",
+      "datetime",
+      "src.lib.flywheel.job_manager",
+      "delete_job",
+      "src.api.models",
+      "get_db_manager",
+      "unittest.mock",
+      "src.api.db_manager",
+      "pytest",
+      "fastapi",
+      "MagicMock",
+      "uuid"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/integration/test_customization_integration.py",
+    "dependencies": [
+      "NIMConfig",
+      "DataSplitConfig",
+      "src.config",
+      "LLMJudgeConfig",
+      "src.lib.integration.es_client",
+      "ES_COLLECTION_NAME",
+      "ObjectId",
+      "Any",
+      "json",
+      "bson",
+      "init_db",
+      "src.tasks.tasks",
+      "src.api.db",
+      "datetime",
+      "src.api.models",
+      "get_db_manager",
+      "unittest.mock",
+      "src.api.db_manager",
+      "pytest",
+      "MagicMock",
+      "create_datasets",
+      "typing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/integration/test_cancellation_integration.py",
+    "dependencies": [
+      "NIMConfig",
+      "DataSplitConfig",
+      "paths",
+      "src.config",
+      "LLMJudgeConfig",
+      "src.lib.integration.es_client",
+      "ES_COLLECTION_NAME",
+      "ObjectId",
+      "FlywheelCancelledError",
+      "src.lib.flywheel.cancellation",
+      "Any",
+      "json",
+      "bson",
+      "init_db",
+      "src.tasks.tasks",
+      "src.api.db",
+      "datetime",
+      "src.api.models",
+      "get_db_manager",
+      "unittest.mock",
+      "src.api.db_manager",
+      "pytest",
+      "MagicMock",
+      "typing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/integration/test_data_processing_workflows.py",
+    "dependencies": [
+      "src.config",
+      "src.lib.integration.es_client",
+      "ES_COLLECTION_NAME",
+      "patch",
+      "ObjectId",
+      "Any",
+      "bson",
+      "init_db",
+      "src.tasks.tasks",
+      "src.api.db",
+      "DatasetType",
+      "src.log_utils",
+      "src.api.models",
+      "get_db_manager",
+      "unittest.mock",
+      "src.api.db_manager",
+      "pytest",
+      "SimilarityConfig",
+      "typing",
+      "setup_logging",
+      "uuid"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/integration/test_job_evaluation.py",
+    "dependencies": [
+      "fastapi.testclient",
+      "celery_app",
+      "src.api.schemas",
+      "app",
+      "src.app",
+      "src.scripts.load_test_data",
+      "get_db",
+      "src.lib.integration.es_client",
+      "ES_COLLECTION_NAME",
+      "ObjectId",
+      "load_data_to_elasticsearch",
+      "DeploymentStatus",
+      "time",
+      "bson",
+      "init_db",
+      "src.tasks.tasks",
+      "src.api.db",
+      "datetime",
+      "src.log_utils",
+      "src.api.models",
+      "collections.abc",
+      "unittest.mock",
+      "pytest",
+      "Generator",
+      "TestClient",
+      "MagicMock",
+      "EvalType",
+      "setup_logging",
+      "uuid"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "tests/integration/test_llm_as_judge_integration.py",
+    "dependencies": [
+      "NIMConfig",
+      "DataSplitConfig",
+      "src.config",
+      "TaskResult",
+      "LLMJudgeConfig",
+      "src.lib.integration.es_client",
+      "ES_COLLECTION_NAME",
+      "ObjectId",
+      "Any",
+      "json",
+      "bson",
+      "init_db",
+      "src.tasks.tasks",
+      "src.api.db",
+      "datetime",
+      "src.api.models",
+      "get_db_manager",
+      "unittest.mock",
+      "src.api.db_manager",
+      "pytest",
+      "MagicMock",
+      "create_datasets",
+      "typing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/log_utils.py",
+    "dependencies": [
+      "src.config",
+      "sys",
+      "settings",
+      "logging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/app.py",
+    "dependencies": [
+      "fastapi",
+      "uvicorn",
+      "init_db",
+      "src.api.db",
+      "FastAPI",
+      "router",
+      "src.lib.nemo.llm_as_judge",
+      "src.log_utils",
+      "src.api.endpoints",
+      "validate_llm_judge",
+      "setup_logging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/config.py",
+    "dependencies": [
+      "pathlib",
+      "Path",
+      "BaseModel",
+      "typing",
+      "BaseSettings",
+      "pydantic_settings",
+      "os",
+      "pydantic",
+      "Any",
+      "yaml"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/tasks/cli.py",
+    "dependencies": [
+      "celery_app",
+      "src.tasks.tasks",
+      "src.lib.nemo.llm_as_judge",
+      "src.log_utils",
+      "validate_llm_judge",
+      "setup_logging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/tasks/tasks.py",
+    "dependencies": [
+      "TaskDBManager",
+      "DataSplitConfig",
+      "FlywheelJobManager",
+      "src.api.schemas",
+      "src.lib.flywheel.cleanup_manager",
+      "DMSClient",
+      "src.lib.flywheel.util",
+      "Callable",
+      "Customizer",
+      "Evaluator",
+      "src.config",
+      "LLMAsJudge",
+      "src.lib.nemo.customizer",
+      "delete_embeddings_index",
+      "src.lib.integration.es_client",
+      "DatasetCreator",
+      "src.lib.nemo.llm_as_judge",
+      "ObjectId",
+      "FlywheelCancelledError",
+      "Celery",
+      "DeploymentStatus",
+      "time",
+      "Any",
+      "src.lib.flywheel.cancellation",
+      "src.lib.integration.dataset_creator",
+      "RecordExporter",
+      "bson",
+      "init_db",
+      "src.lib.nemo.evaluator",
+      "src.api.db",
+      "datetime",
+      "src.lib.flywheel.job_manager",
+      "src.log_utils",
+      "src.lib.nemo.dms_client",
+      "src.api.models",
+      "os",
+      "collections.abc",
+      "src.api.db_manager",
+      "MLflowClient",
+      "celery",
+      "src.lib.integration.record_exporter",
+      "src.lib.integration.mlflow_client",
+      "CleanupManager",
+      "typing",
+      "setup_logging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/scripts/load_test_data.py",
+    "dependencies": [
+      "validate_path",
+      "json",
+      "lib.integration.es_client",
+      "sys",
+      "src.scripts.utils",
+      "typing",
+      "datetime",
+      "ES_COLLECTION_NAME",
+      "argparse",
+      "os",
+      "Any"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/scripts/utils.py",
+    "dependencies": [
+      "Path",
+      "os",
+      "sys",
+      "pathlib"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/scripts/aiva.py",
+    "dependencies": [
+      "json",
+      "os",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/nemo/dms_client.py",
+    "dependencies": [
+      "src.config",
+      "Any",
+      "typing",
+      "setup_logging",
+      "src.lib.flywheel.cancellation",
+      "src.log_utils",
+      "check_cancellation",
+      "Callable",
+      "requests",
+      "collections.abc",
+      "time",
+      "EmbeddingConfig"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/nemo/llm_as_judge.py",
+    "dependencies": [
+      "src.config",
+      "sys",
+      "DMSClient",
+      "src.log_utils",
+      "src.lib.nemo.dms_client",
+      "requests",
+      "time",
+      "setup_logging",
+      "settings"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/nemo/data_uploader.py",
+    "dependencies": [
+      "src.config",
+      "huggingface_hub",
+      "typing",
+      "src.log_utils",
+      "HfApi",
+      "requests",
+      "os",
+      "Any",
+      "setup_logging",
+      "settings",
+      "io"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/nemo/customizer.py",
+    "dependencies": [
+      "src.config",
+      "Any",
+      "typing",
+      "src.log_utils",
+      "check_cancellation",
+      "requests",
+      "src.lib.flywheel.cancellation",
+      "CustomizerConfig",
+      "time",
+      "setup_logging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/nemo/evaluator.py",
+    "dependencies": [
+      "src.config",
+      "sleep",
+      "ToolEvalType",
+      "typing",
+      "src.lib.flywheel.cancellation",
+      "src.log_utils",
+      "check_cancellation",
+      "src.api.models",
+      "requests",
+      "time",
+      "Any",
+      "setup_logging",
+      "settings"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/nemo/embedding.py",
+    "dependencies": [
+      "src.config",
+      "json",
+      "src.log_utils",
+      "requests",
+      "settings",
+      "setup_logging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/flywheel/helpers.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/flywheel/cancellation.py",
+    "dependencies": [
+      "src.log_utils",
+      "get_db_manager",
+      "setup_logging",
+      "src.api.db_manager"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/flywheel/job_manager.py",
+    "dependencies": [
+      "src.config",
+      "DataUploader",
+      "MLflowClient",
+      "TaskDBManager",
+      "bson",
+      "src.lib.nemo.customizer",
+      "src.lib.nemo.evaluator",
+      "src.log_utils",
+      "src.lib.nemo.data_uploader",
+      "FlywheelRun",
+      "ObjectId",
+      "src.api.models",
+      "Customizer",
+      "src.lib.integration.mlflow_client",
+      "Evaluator",
+      "settings",
+      "setup_logging",
+      "src.api.db_manager"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/flywheel/cleanup_manager.py",
+    "dependencies": [
+      "src.config",
+      "NIMConfig",
+      "TaskDBManager",
+      "bson",
+      "src.lib.nemo.customizer",
+      "typing",
+      "DMSClient",
+      "src.log_utils",
+      "src.lib.nemo.dms_client",
+      "ObjectId",
+      "Customizer",
+      "Any",
+      "setup_logging",
+      "src.api.db_manager"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/flywheel/icl_selection.py",
+    "dependencies": [
+      "src.lib.flywheel.util",
+      "tiktoken",
+      "copy",
+      "src.config",
+      "typing",
+      "Embedding",
+      "collections",
+      "src.lib.integration.es_client",
+      "src.lib.nemo.embedding",
+      "Any",
+      "json",
+      "ICLConfig",
+      "src.log_utils",
+      "src.api.models",
+      "defaultdict",
+      "deepcopy",
+      "Message",
+      "WorkloadClassification",
+      "setup_logging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/flywheel/util.py",
+    "dependencies": [
+      "src.config",
+      "json",
+      "sklearn.model_selection",
+      "deepcopy",
+      "numpy",
+      "DataSplitConfig",
+      "__future__",
+      "typing",
+      "Counter",
+      "copy",
+      "collections",
+      "src.log_utils",
+      "src.api.models",
+      "train_test_split",
+      "TYPE_CHECKING",
+      "annotations",
+      "WorkloadClassification",
+      "setup_logging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/integration/dataset_creator.py",
+    "dependencies": [
+      "DataSplitConfig",
+      "ICLSelection",
+      "src.lib.flywheel.util",
+      "src.config",
+      "src.lib.flywheel.icl_selection",
+      "get_db",
+      "src.lib.integration.data_validator",
+      "ObjectId",
+      "Any",
+      "json",
+      "bson",
+      "src.api.db",
+      "datetime",
+      "DatasetType",
+      "src.log_utils",
+      "src.api.models",
+      "DataValidator",
+      "DataUploader",
+      "src.lib.nemo.data_uploader",
+      "typing",
+      "setup_logging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/integration/data_validator.py",
+    "dependencies": [
+      "src.config",
+      "Any",
+      "DataSplitConfig",
+      "typing",
+      "src.log_utils",
+      "random",
+      "OpenAIFormatValidator",
+      "src.api.models",
+      "src.lib.integration.openai_format_validator",
+      "WorkloadClassification",
+      "setup_logging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/integration/es_client.py",
+    "dependencies": [
+      "ConnectionError",
+      "typing",
+      "extract_user_query",
+      "datetime",
+      "elasticsearch.helpers",
+      "src.lib.flywheel.util",
+      "src.log_utils",
+      "elasticsearch",
+      "os",
+      "time",
+      "Any",
+      "setup_logging",
+      "bulk"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/integration/record_exporter.py",
+    "dependencies": [
+      "src.config",
+      "Elasticsearch",
+      "DataSplitConfig",
+      "src.lib.integration.es_client",
+      "src.log_utils",
+      "ES_COLLECTION_NAME",
+      "elasticsearch",
+      "setup_logging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/integration/mlflow_client.py",
+    "dependencies": [
+      "src.config",
+      "json",
+      "MLflowConfig",
+      "WorkloadClassification",
+      "pathlib",
+      "mlflow",
+      "Path",
+      "shutil",
+      "zipfile",
+      "typing",
+      "pandas",
+      "src.log_utils",
+      "src.api.models",
+      "requests",
+      "Any",
+      "setup_logging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/lib/integration/openai_format_validator.py",
+    "dependencies": [
+      "json",
+      "Any",
+      "src.log_utils",
+      "typing",
+      "setup_logging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/api/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/api/job_service.py",
+    "dependencies": [
+      "fastapi",
+      "bson.errors",
+      "HTTPException",
+      "bson",
+      "src.api.schemas",
+      "src.tasks.tasks",
+      "src.api.db",
+      "get_db",
+      "src.log_utils",
+      "FlywheelRun",
+      "ObjectId",
+      "cancel_job_resources",
+      "src.api.models",
+      "get_db_manager",
+      "InvalidId",
+      "setup_logging",
+      "src.api.db_manager"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/api/db_manager.py",
+    "dependencies": [
+      "bson",
+      "__future__",
+      "src.api.schemas",
+      "typing",
+      "src.api.db",
+      "datetime",
+      "get_db",
+      "Mapping",
+      "src.api.models",
+      "ObjectId",
+      "the",
+      "collections.abc",
+      "annotations",
+      "DeploymentStatus",
+      "Any"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/api/db.py",
+    "dependencies": [
+      "pymongo.database",
+      "pymongo",
+      "Database",
+      "os",
+      "MongoClient"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/api/models.py",
+    "dependencies": [
+      "src.config",
+      "Dataset",
+      "bson",
+      "DataSplitConfig",
+      "src.api.schemas",
+      "BaseModel",
+      "enum",
+      "datetime",
+      "typing",
+      "Enum",
+      "ObjectId",
+      "pydantic",
+      "Any"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/api/schemas.py",
+    "dependencies": [
+      "src.config",
+      "DataSplitConfig",
+      "BaseModel",
+      "enum",
+      "datetime",
+      "Enum",
+      "pydantic"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "src/api/endpoints.py",
+    "dependencies": [
+      "fastapi",
+      "cancel_job",
+      "APIRouter",
+      "src.api.schemas",
+      "src.tasks.tasks",
+      "src.api.db",
+      "datetime",
+      "src.api.job_service",
+      "get_db",
+      "src.log_utils",
+      "FlywheelRun",
+      "src.api.models",
+      "setup_logging",
+      "run_nim_workflow_dag"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "architecture/nim_workflow.puml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  }
+]
